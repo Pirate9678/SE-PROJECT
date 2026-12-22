@@ -1,0 +1,27 @@
+"""Job Application Tracker API.
+
+A small REST API for tracking job applications: sign up, log in, and
+keep track of where you applied, what stage each application is at, and
+when to follow up.
+"""
+
+from fastapi import FastAPI
+
+from app.database import Base, engine
+from app.routers import applications, auth
+
+Base.metadata.create_all(bind=engine)
+
+app = FastAPI(
+    title="Job Application Tracker API",
+    description="Track job applications, statuses and follow-ups.",
+    version="1.0.0",
+)
+
+app.include_router(auth.router)
+app.include_router(applications.router)
+
+
+@app.get("/health", tags=["health"])
+def health_check() -> dict[str, str]:
+    return {"status": "ok"}
