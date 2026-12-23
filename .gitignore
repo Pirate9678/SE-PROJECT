@@ -10,3 +10,7 @@ htmlcov/
 .DS_Store
 .idea/
 .vscode/
+
+# OS / editor swap files
+Thumbs.db
+*.swp
