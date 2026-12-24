@@ -52,8 +52,8 @@ another user's data.
 ## Running locally
 
 ```bash
-git clone <this-repo>
-cd job-tracker-api
+git clone https://github.com/Pirate9678/SE-PROJECT.git
+cd SE-PROJECT
 
 python3 -m venv .venv
 source .venv/bin/activate
