@@ -24,4 +24,5 @@ app.include_router(applications.router)
 
 @app.get("/health", tags=["health"])
 def health_check() -> dict[str, str]:
+    """Liveness probe: return ok when the API process is serving."""
     return {"status": "ok"}
