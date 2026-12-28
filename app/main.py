@@ -18,6 +18,7 @@ app = FastAPI(
     version="1.0.0",
 )
 
+# Auth routes (signup/login) and the applications CRUD routes.
 app.include_router(auth.router)
 app.include_router(applications.router)
 
