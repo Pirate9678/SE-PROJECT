@@ -10,6 +10,7 @@ from fastapi import FastAPI
 from app.database import Base, engine
 from app.routers import applications, auth
 
+# Create any missing tables on startup (no-op if they already exist).
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
