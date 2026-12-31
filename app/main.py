@@ -2,7 +2,8 @@
 
 A small REST API for tracking job applications: sign up, log in, and
 keep track of where you applied, what stage each application is at, and
-when to follow up.
+when to follow up. Interactive docs live at /docs and a liveness
+probe at /health.
 """
 
 from fastapi import FastAPI
